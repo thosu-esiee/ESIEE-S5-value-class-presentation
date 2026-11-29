@@ -5,9 +5,9 @@ void main() {
     var test4 = Integer.valueOf(1000) == Integer.valueOf(1000);
 
     IO.println("Test 1 with 67  : " + test1);
-    IO.println("Test 1 with 127 : " + test2);
-    IO.println("Test 1 with 128 : " + test3);
-    IO.println("Test 1 with 1000: " + test4);
+    IO.println("Test 2 with 127 : " + test2);
+    IO.println("Test 3 with 128 : " + test3);
+    IO.println("Test 4 with 1000: " + test4);
     
     IO.println("Identity of Integer.valueOf(67)  : " + Objects.hasIdentity(Integer.valueOf(67)));
     IO.println("Identity of Integer.valueOf(127) : " + Objects.hasIdentity(Integer.valueOf(127)));
