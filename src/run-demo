@@ -1,0 +1,4 @@
+#!/bin/bash
+for p in pixel-identity pixel-value point-identity point-value; do 
+  /opt/jdk-28/bin/java --enable-preview -Xmx2g ValueClassTest.java $p
+done
